@@ -1466,7 +1466,7 @@
         spawnPaperCrumbs(tearX, geo.coverY + 4, geo.coverY + geo.coverH - 4, 3);
       }
 
-      // 60% 이상 드래그하거나 42% 이상 상태에서 빠르게 플릭 시 즉시 분리
+      // 30% 이상 드래그하거나 42% 이상 상태에서 빠르게 플릭 시 즉시 분리
       if (rawProgress >= 0.75 || (rawProgress >= 0.42 && vx > 1.65)) {
         paperState.dragging = false;
         triggerFullPaperDetach();
