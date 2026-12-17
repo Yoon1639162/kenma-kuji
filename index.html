@@ -449,8 +449,8 @@
     const PRIZE_CONFIG = [
       {
         rank: 'A',
-        name: '코즈메 켄마 A상 룩업 피규어',
-        shortName: 'A상 룩업 피규어',
+        name: '코즈메 켄마 룩업 피규어',
+        shortName: '룩업 피규어',
         count: 1,
         defaultSrc: './a.png',
         accent: '#F59E0B',
@@ -1466,7 +1466,7 @@
         spawnPaperCrumbs(tearX, geo.coverY + 4, geo.coverY + geo.coverH - 4, 3);
       }
 
-      // 75% 이상 드래그하거나 42% 이상 상태에서 빠르게 플릭 시 즉시 분리
+      // 60% 이상 드래그하거나 42% 이상 상태에서 빠르게 플릭 시 즉시 분리
       if (rawProgress >= 0.75 || (rawProgress >= 0.42 && vx > 1.65)) {
         paperState.dragging = false;
         triggerFullPaperDetach();
@@ -1547,7 +1547,7 @@
         document.getElementById('reveal-prize-name').textContent = prize.name;
         document.getElementById('reveal-prize-sub').textContent =
           ticket.rank === 'A'
-            ? '🎉 단 1개뿐인 최고 등급 경품에 당첨되셨습니다!'
+            ? '🎉  최고 등급 경품에 당첨되셨습니다!'
             : `#${String(ticket.no).padStart(2, '0')}번 복권에서 획득한 상품입니다.`;
 
         document.getElementById('reveal-result-box').classList.remove('hidden');
